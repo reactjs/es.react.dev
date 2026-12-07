@@ -55,12 +55,22 @@ por los mantenedores del proyecto.
 
 ## Cumplimiento
 
+<<<<<<< HEAD
 Los casos de comportamiento abusivo, acosador o inaceptable pueden ser reportados
 poniéndose en contacto con el equipo del proyecto en <opensource-conduct@fb.com>. Todas
 las quejas serán revisadas e investigadas y darán lugar a la respuesta se considere
 necesaria y adecuada a las circunstancias. El equipo del proyecto esta obligado a
 mantener la confidencialidad con respecto al denunciante de un incidente.
 Podrán publicarse por separado más detalles sobre políticas de cumplimiento específicas.
+=======
+Instances of abusive, harassing, or otherwise unacceptable behavior may be
+reported by following the
+[reporting instructions in React's Code of Conduct](https://github.com/react/react/blob/main/CODE_OF_CONDUCT.md#enforcement).
+All complaints will be reviewed and investigated and will result in a response that
+is deemed necessary and appropriate to the circumstances. The project team is
+obligated to maintain confidentiality with regard to the reporter of an incident.
+Further details of specific enforcement policies may be posted separately.
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 Los mantenedores del proyecto que no sigan o hagan cumplir el Código de Conducta de
 buena fe pueden enfrentarse a repercusiones temporales o permanentes, según determinen
